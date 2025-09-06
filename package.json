@@ -1,0 +1,20 @@
+{
+  "name": "r2-cdn-worker",
+  "version": "1.0.0",
+  "description": "R2 CDN with presigned URLs via Cloudflare Worker",
+  "main": "src/worker.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler publish",
+    "test": "vitest",
+    "upload": "node scripts/upload-files.js"
+  },
+  "dependencies": {
+    "aws4fetch": "^1.0.17"
+  },
+  "devDependencies": {
+    "wrangler": "^3.0.0",
+    "vitest": "^0.34.0",
+    "@aws-sdk/client-s3": "^3.0.0"
+  }
+}
