@@ -10,7 +10,11 @@ BUCKET_NAME = "scry-component-snapshot-bucket"
 vars = { ENVIRONMENT = "development" }
 
 [env.production]
-vars = { ENVIRONMENT = "production" }
+vars = { ENVIRONMENT = "production" }\
+
+# wrangler.toml (wrangler v3.88.0^)
+[observability.logs]
+enabled = true
 
 # For production deployment, these will be set via wrangler secret put
 # R2_ACCESS_KEY_ID
